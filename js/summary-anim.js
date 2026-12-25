@@ -50,7 +50,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const badge = document.getElementById('summaryBadge');
     const output = document.getElementById('summaryTextOutput');
 
-    const defaultIntroText = "Analyste des dynamiques géopolitiques et stratégiques, je déploie une approche résolument pluridisciplinaire au croisement des relations internationales, de la philosophie politique, de l'éthique et du management. Ma méthodologie éprouve les vulnérabilités structurelles contemporaines : guerre économique, confrontation informationnelle, militarisation des espaces critiques et logiques de contingence face aux chocs imprévus.\n\nVous trouverez ici mes analyses, mes travaux de recherches, mes projets et mes artworks.";
+    const defaultIntroText = "Analyste des dynamiques géopolitiques et organisationnelles, je croise relations internationales, philosophie politique et management pour décrypter les systèmes complexes. Qu'il s'agisse d'une crise stratégique ou du fonctionnement interne d'une structure, ma méthode consiste à démonter chaque problème pièce par pièce — outils, processus et facteur humain — afin d'identifier les failles invisibles, corriger sans brusquer et préparer l'avenir.\n\nVous trouverez ici mes analyses, mes travaux de recherche, mes projets et mes artworks.";
+
 
     if (trigger && badge && output) {
         const customText = trigger.getAttribute('data-summary-text') || defaultIntroText;
